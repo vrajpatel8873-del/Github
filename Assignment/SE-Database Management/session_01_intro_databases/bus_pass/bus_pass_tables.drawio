@@ -1,0 +1,30 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="bus_pass_tables" name="bus_pass_tables">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="passengers" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-size:12px&quot; border=&quot;1&quot; cellpadding=&quot;4&quot;&gt;&lt;tr&gt;&lt;th colspan=&quot;4&quot; style=&quot;background:#dae8fc&quot;&gt;passengers&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th&gt;passenger_id (PK)&lt;/th&gt;&lt;th&gt;name&lt;/th&gt;&lt;th&gt;city&lt;/th&gt;&lt;th&gt;phone&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;Riya Shah&lt;/td&gt;&lt;td&gt;Ahmedabad&lt;/td&gt;&lt;td&gt;98250 00001&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;Arjun Mehta&lt;/td&gt;&lt;td&gt;Surat&lt;/td&gt;&lt;td&gt;98250 00002&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;Priya Patel&lt;/td&gt;&lt;td&gt;Rajkot&lt;/td&gt;&lt;td&gt;98250 00003&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=#6c8ebf;fillColor=#ffffff;overflow=fill;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="380" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="passes" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-size:12px&quot; border=&quot;1&quot; cellpadding=&quot;4&quot;&gt;&lt;tr&gt;&lt;th colspan=&quot;5&quot; style=&quot;background:#d5e8d4&quot;&gt;passes&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th&gt;pass_id (PK)&lt;/th&gt;&lt;th&gt;passenger_id (FK)&lt;/th&gt;&lt;th&gt;route_id (FK)&lt;/th&gt;&lt;th&gt;issued_on&lt;/th&gt;&lt;th&gt;valid_till&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;101&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;2026-10-01&lt;/td&gt;&lt;td&gt;2026-10-31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;102&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;2026-11-01&lt;/td&gt;&lt;td&gt;2026-11-30&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;103&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;2026-11-05&lt;/td&gt;&lt;td&gt;2026-12-04&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=#82b366;fillColor=#ffffff;overflow=fill;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="40" y="320" width="480" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="routes" value="&lt;table style=&quot;width:100%;border-collapse:collapse;font-size:12px&quot; border=&quot;1&quot; cellpadding=&quot;4&quot;&gt;&lt;tr&gt;&lt;th colspan=&quot;4&quot; style=&quot;background:#ffe6cc&quot;&gt;routes&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;th&gt;route_id (PK)&lt;/th&gt;&lt;th&gt;route_name&lt;/th&gt;&lt;th&gt;from_city&lt;/th&gt;&lt;th&gt;to_city&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;AMD-GNR Express&lt;/td&gt;&lt;td&gt;Ahmedabad&lt;/td&gt;&lt;td&gt;Gandhinagar&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;SRT-VDR Line&lt;/td&gt;&lt;td&gt;Surat&lt;/td&gt;&lt;td&gt;Vadodara&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;RJT-JGD Link&lt;/td&gt;&lt;td&gt;Rajkot&lt;/td&gt;&lt;td&gt;Jamnagar&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=#d79b00;fillColor=#ffffff;overflow=fill;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="640" y="320" width="420" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge1" value="one-to-many" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="passengers" target="passes">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="edge2" value="one-to-many" style="endArrow=classic;html=1;strokeWidth=2;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="routes" target="passes">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

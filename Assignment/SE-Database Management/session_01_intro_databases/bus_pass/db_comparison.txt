@@ -1,0 +1,8 @@
+Database    | Licence                                    | Needs a server | One real use
+------------|--------------------------------------------|----------------|-----------------------------------------
+MySQL       | Open source (GPL), paid commercial edition | yes            | Storing data behind WordPress websites
+PostgreSQL  | Free, permissive open source licence       | yes            | Apps that need complex, strict queries
+Oracle      | Paid commercial product from Oracle        | yes            | Large banks and government ticketing
+SQLite      | Public domain, free for any use            | no             | Offline data inside mobile apps
+
+Chosen for the bus pass system: MySQL
